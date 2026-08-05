@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人天賦潛能與世界觀探索檔案</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tech: {
+                            50: '#f8fafc',
+                            100: '#f1f5f9',
+                            200: '#e2e8f0',
+                            300: '#cbd5e1',
+                            400: '#94a3b8',
+                            500: '#64748b',
+                            600: '#475569',
+                            700: '#334155',
+                            800: '#1e293b',
+                            900: '#0f172a',
+                        },
+                        accent: {
+                            blue: '#2563eb',
+                            indigo: '#4f46e5',
+                            cyan: '#0891b2',
+                            teal: '#0d9488',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'Inter', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        ::selection { background-color: #3b82f6; color: #ffffff; }
+        .bg-grid-pattern {
+            background-size: 30px 30px;
+            background-image: linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+        }
+        .glow-effect { box-shadow: 0 0 50px -12px rgba(37, 99, 235, 0.12); }
+    </style>
+</head>
+<body class="bg-tech-50 text-tech-800 font-sans antialiased bg-grid-pattern min-h-screen relative">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-white/80 border-b border-tech-200/80 transition-all">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-tech-900 flex items-center justify-center text-white font-mono font-bold text-sm shadow-md">
+                    TP
+                </div>
+                <span class="font-bold text-tech-900 tracking-tight text-lg">TALENT & POTENTIAL</span>
+            </div>
+            
+            <nav class="hidden md:flex items-center space-x-1 text-sm font-medium text-tech-600">
+                <a href="#core-talent" class="px-3 py-2 rounded-md hover:text-tech-900 hover:bg-tech-100/60 transition-colors">核心天賦</a>
+                <a href="#redefinition" class="px-3 py-2 rounded-md hover:text-tech-900 hover:bg-tech-100/60 transition-colors">觀念重構</a>
+                <a href="#responsibility" class="px-3 py-2 rounded-md hover:text-tech-900 hover:bg-tech-100/60 transition-colors">責任邊界</a>
+                <a href="#roadmap" class="px-3 py-2 rounded-md hover:text-tech-900 hover:bg-tech-100/60 transition-colors">十年藍圖</a>
+                <a href="#challenge" class="px-3 py-2 rounded-md hover:text-tech-900 hover:bg-tech-100/60 transition-colors">核心課題</a>
+            </nav>
+
+            <button id="mobile-menu-btn" class="md:hidden p-2 rounded-md text-tech-600 hover:bg-tech-100">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </div>
+        
+        <div id="mobile-menu" class="hidden md:hidden border-b border-tech-200 bg-white px-4 pt-2 pb-4 space-y-1 text-sm">
+            <a href="#core-talent" class="block px-3 py-2 rounded-md text-tech-700 hover:bg-tech-100">核心天賦</a>
+            <a href="#redefinition" class="block px-3 py-2 rounded-md text-tech-700 hover:bg-tech-100">觀念重構</a>
+            <a href="#responsibility" class="block px-3 py-2 rounded-md text-tech-700 hover:bg-tech-100">責任邊界</a>
+            <a href="#roadmap" class="block px-3 py-2 rounded-md text-tech-700 hover:bg-tech-100">十年藍圖</a>
+            <a href="#challenge" class="block px-3 py-2 rounded-md text-tech-700 hover:bg-tech-100">核心課題</a>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16">
+
+        <!-- HERO SECTION -->
+        <section class="relative py-12 md:py-16 bg-white/70 backdrop-blur-md rounded-3xl border border-white p-8 md:p-12 shadow-sm glow-effect overflow-hidden">
+            <div class="relative z-10 max-w-3xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-tech-100 border border-tech-200 text-tech-700 text-xs font-semibold uppercase tracking-wider mb-6">
+                    <span class="w-2 h-2 rounded-full bg-accent-blue animate-pulse"></span>
+                    個人天賦與世界觀深度解析報告
+                </div>
+                <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-tech-900 tracking-tight leading-tight mb-6">
+                    重新定義價值，<br/>
+                    把抽象轉化為<span class="bg-gradient-to-r from-accent-blue via-accent-indigo to-accent-cyan bg-clip-text text-transparent">可運作的系統</span>
+                </h1>
+                <p class="text-lg md:text-xl text-tech-600 leading-relaxed mb-8">
+                    「你的天賦不是一項單純的技能，而是一種高階認知能力：將模糊、複雜、難以判斷的人事物，整理成一套可以理解、可以持續改善的系統，讓人更有能力管理自己的人生。」
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-tech-100">
+                    <div class="p-3 rounded-xl bg-tech-50/80 border border-tech-200/60">
+                        <div class="text-xs text-tech-500 font-medium">心流機制</div>
+                        <div class="text-sm font-bold text-tech-800 mt-0.5">發現 → 假設 → 驗證 → 修正</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-tech-50/80 border border-tech-200/60">
+                        <div class="text-xs text-tech-500 font-medium">核心驅動</div>
+                        <div class="text-sm font-bold text-tech-800 mt-0.5">追問本質與對價公平</div>
+                    </div>
+                    <div class="p-3 rounded-xl bg-tech-50/80 border border-tech-200/60">
+                        <div class="text-xs text-tech-500 font-medium">十年終極課題</div>
+                        <div class="text-sm font-bold text-tech-800 mt-0.5">讓「累積」本身產生吸引力</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 1: CORE TALENT -->
+        <section id="core-talent" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-2 h-6 bg-accent-blue rounded-full"></div>
+                <h2 class="text-2xl font-bold text-tech-900 tracking-tight">一、 核心天賦與心流來源</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-2xl p-6 border border-tech-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-xl bg-blue-50 text-accent-blue flex items-center justify-center font-bold mb-4">01</div>
+                        <h3 class="text-lg font-bold text-tech-900 mb-2">認知天賦：系統建構能力</h3>
+                        <p class="text-tech-600 text-sm leading-relaxed mb-4">
+                            你的天賦不是傳統的功能型技能（如單純設計或銷售），而是一種深層的認知轉化能力：把模糊、複雜、難以判斷的人事物，整理成一套可以理解、可以持續改善的系統。
+                        </p>
+                    </div>
+                    <div class="bg-tech-50 p-3.5 rounded-xl text-xs text-tech-600 border border-tech-100">
+                        💡 <strong>洞察：</strong> 量化只是手段，你真正追求的是「讓人更清晰地理解自己」。
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 border border-tech-200/80 shadow-sm hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-xl bg-indigo-50 text-accent-indigo flex items-center justify-center font-bold mb-4">02</div>
+                        <h3 class="text-lg font-bold text-tech-900 mb-2">心流來源：建構與驗證循環</h3>
+                        <p class="text-tech-600 text-sm leading-relaxed mb-4">
+                            你的快樂不來自於「完成」，而是來自於把一個混亂、無結構的問題，建立成一套可以運作的方法論。
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-5 gap-1 text-center text-xs font-medium text-tech-700 bg-tech-50 p-3 rounded-xl border border-tech-100 items-center">
+                        <div>發現問題</div><div class="text-tech-400">→</div><div>建立假設</div><div class="text-tech-400">→</div><div class="font-bold text-accent-indigo">驗證修正</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: CONCEPT REDEFINITION -->
+        <section id="redefinition" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-2 h-6 bg-accent-indigo rounded-full"></div>
+                <h2 class="text-2xl font-bold text-tech-900 tracking-tight">二、 觀念重構模式 (Concept Redefinition)</h2>
+            </div>
+            <p class="text-tech-600 text-sm mb-6">你會自然地追問概念的本質，並重新給予高維度的定義：</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white p-5 rounded-2xl border border-tech-200/80">
+                    <span class="text-xs font-mono text-tech-400">Taste</span>
+                    <h4 class="text-base font-bold text-tech-900 mt-1 mb-2">品味</h4>
+                    <p class="text-xs text-tech-500 line-through mb-1">傳統：視覺美感</p>
+                    <p class="text-sm font-semibold text-accent-blue">深度理解後形成穩定一致的判斷。</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-tech-200/80">
+                    <span class="text-xs font-mono text-tech-400">Asset</span>
+                    <h4 class="text-base font-bold text-tech-900 mt-1 mb-2">資產</h4>
+                    <p class="text-xs text-tech-500 line-through mb-1">傳統：金錢存款</p>
+                    <p class="text-sm font-semibold text-accent-blue">個體已經具備並可調用的價值。</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-tech-200/80">
+                    <span class="text-xs font-mono text-tech-400">Business</span>
+                    <h4 class="text-base font-bold text-tech-900 mt-1 mb-2">商業</h4>
+                    <p class="text-xs text-tech-500 line-through mb-1">傳統：營利賺錢</p>
+                    <p class="text-sm font-semibold text-accent-blue">對價值與責任的一場大型驗證機制。</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-tech-200/80">
+                    <span class="text-xs font-mono text-tech-400">Decision</span>
+                    <h4 class="text-base font-bold text-tech-900 mt-1 mb-2">決策</h4>
+                    <p class="text-xs text-tech-500 line-through mb-1">傳統：選對答案</p>
+                    <p class="text-sm font-semibold text-accent-blue">持續改善與優化現況的方法系統。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: RESPONSIBILITY MATRIX -->
+        <section id="responsibility" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-2 h-6 bg-accent-cyan rounded-full"></div>
+                <h2 class="text-2xl font-bold text-tech-900 tracking-tight">三、 責任公平哲學與系統邊界</h2>
+            </div>
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-tech-200/80 shadow-sm">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div class="p-4 rounded-xl bg-tech-50 border border-tech-200/60">
+                        <div class="text-xs font-bold text-accent-blue mb-1">你的責任 My Role</div>
+                        <div class="text-base font-bold text-tech-900 mb-2">降低摩擦成本</div>
+                        <div class="text-xs text-tech-600">極致優化流程，讓用戶記錄障礙降到最低。</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-tech-50 border border-tech-200/60">
+                        <div class="text-xs font-bold text-accent-indigo mb-1">用戶責任 User Role</div>
+                        <div class="text-base font-bold text-tech-900 mb-2">提供真實資料</div>
+                        <div class="text-xs text-tech-600">願意面對自己，持續提供真實數據。</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-tech-50 border border-tech-200/60">
+                        <div class="text-xs font-bold text-accent-cyan mb-1">系統責任 System Role</div>
+                        <div class="text-base font-bold text-tech-900 mb-2">提供有效分析</div>
+                        <div class="text-xs text-tech-600">將數據整理成具備洞察力的分析結果。</div>
+                    </div>
+                    <div class="p-4 rounded-xl bg-tech-50 border border-tech-200/60">
+                        <div class="text-xs font-bold text-accent-teal mb-1">商業責任 Business Role</div>
+                        <div class="text-base font-bold text-tech-900 mb-2">對價公平交換</div>
+                        <div class="text-xs text-tech-600">用合理價格建立永續健康的機制。</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: IKIGAI & ROADMAP -->
+        <section id="roadmap" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-2 h-6 bg-accent-blue rounded-full"></div>
+                <h2 class="text-2xl font-bold text-tech-900 tracking-tight">四、 未來十年職涯演進藍圖</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="bg-white p-6 rounded-2xl border border-tech-200/80">
+                    <div class="text-xs font-mono font-bold text-accent-blue">00 - 02 年</div>
+                    <h3 class="text-base font-bold text-tech-900 mt-1 mb-2">建立方法</h3>
+                    <p class="text-xs text-tech-600">專注建立第一版「人生資產模型」底層方法論。</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-tech-200/80">
+                    <div class="text-xs font-mono font-bold text-accent-indigo">02 - 04 年</div>
+                    <h3 class="text-base font-bold text-tech-900 mt-1 mb-2">深度驗證</h3>
+                    <p class="text-xs text-tech-600">深入分析 100~300 位用戶，持續修正並確立有效模型。</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-tech-200/80">
+                    <div class="text-xs font-mono font-bold text-accent-cyan">04 - 07 年</div>
+                    <h3 class="text-base font-bold text-tech-900 mt-1 mb-2">產品化落地</h3>
+                    <p class="text-xs text-tech-600">結合 AI、SaaS 與社群，打造第一套完整營運產品。</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-tech-200/80">
+                    <div class="text-xs font-mono font-bold text-accent-teal">07 - 10 年</div>
+                    <h3 class="text-base font-bold text-tech-900 mt-1 mb-2">建立新分類</h3>
+                    <p class="text-xs text-tech-600">定義「人生資產管理」品類，成為代表性思考體系。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: CORE CHALLENGES (核心課題) -->
+        <section id="challenge" class="scroll-mt-20">
+            <div class="flex items-center gap-3 mb-6">
+                <div class="w-2 h-6 bg-amber-500 rounded-full"></div>
+                <h2 class="text-2xl font-bold text-tech-900 tracking-tight">五、 核心課題與突破路徑</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-tech-200/80 shadow-sm">
+                    <h3 class="text-base font-bold text-tech-900 mb-4 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-amber-500"></span> 潛在瓶頸：完美主義與過度架構
+                    </h3>
+                    <ul class="space-y-3 text-xs text-tech-600 leading-relaxed">
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-500 font-bold">•</span>
+                            <span><strong>陷入過度架構：</strong>容易在 MVP（最小可行性產品）尚未驗證前，就花費大量精力設計過於宏大的系統。</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-amber-500 font-bold">•</span>
+                            <span><strong>認知門檻過高：</strong>思考過於抽象與系統化，可能讓一般用戶在剛接觸時感到理解負荷過重。</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-tech-200/80 shadow-sm">
+                    <h3 class="text-base font-bold text-tech-900 mb-4 flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-accent-blue"></span> 突破策略：小步快跑與降維表達
+                    </h3>
+                    <ul class="space-y-3 text-xs text-tech-600 leading-relaxed">
+                        <li class="flex items-start gap-2">
+                            <span class="text-accent-blue font-bold">•</span>
+                            <span><strong>讓「累積」產生吸引力：</strong>設計低門檻的啟動機制，讓使用者在極短時間內感受到系統帶來的秩序感與價值。</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="text-accent-blue font-bold">•</span>
+                            <span><strong>高維思考，低維呈現：</strong>將底層複雜的運算與邏輯隱藏在後台，前端僅輸出極簡、可執行的下一步行動建議。</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        });
+    </script>
+</body>
+</html>
